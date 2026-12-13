@@ -1,0 +1,13 @@
+
+# Apache Spark and Machine Learning
+pyspark==4.0.1
+
+# Apache Kafka Producer
+confluent-kafka
+
+# Dashboard and Data Processing
+streamlit>=1.37
+pandas
+
+# PostgreSQL Connection
+psycopg2-binary
